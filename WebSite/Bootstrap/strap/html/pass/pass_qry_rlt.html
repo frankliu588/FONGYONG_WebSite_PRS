@@ -1,0 +1,354 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<head>
+    <meta charset="utf-8">
+    <title>FDA-PMDS 產品通路管理資訊系統</title>
+    <!--SEO Meta Tags-->
+    <meta name="description" content="FDA-PMDS 產品通路管理資訊系統" />
+    <meta name="keywords" content="FDA-PMDS 產品通路管理資訊系統" />
+    <meta name="author" content="FDA-PMDS 產品通路管理資訊系統" />
+    <!--Mobile Specific Meta Tag-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <!--Favicon-->
+    <link href="../../inc/img/favicon.ico" rel="icon" />
+    <!--Master Slider Styles-->
+    <!-- menu -->
+    <link href="../../inc/plugin/bootstrap/bootstrap.css" rel="stylesheet">
+    <link href="../../inc/css/icomoon/style.css" rel="stylesheet">
+    <link href="../../inc/plugin/bootstrap-select/css/bootstrap-select.css" rel="stylesheet">
+    <link href="../../inc/plugin/datepicker/datepicker3.css" rel="stylesheet">
+    <link href="../../inc/css/cf-layout.css" rel="stylesheet">
+    <link href="../../inc/css/animate.css" rel="stylesheet">
+    <link href="../../../pmds/css/spinner.css" rel="stylesheet" />
+</head>
+<!--Body-->
+
+<body class="has-rwd">
+    <div id="header"></div>
+    <div class="main-container ">
+        <div id="cframe">
+            <!-- load-nav -->
+        </div>
+        <div id="right-content">
+            <!-- <div class="content" style="padding: 0"> -->
+            <div class="breadcrumb-hold">
+                <ol class="breadcrumb">
+                    <li><a href="../../html/wellcom/main.html">首頁</a></li>
+                    <li class="active">具結先行放行</li>
+                </ol>
+            </div>
+            <div class="content">
+                <h1 class="main-title">
+                    具結先行放行
+                    <a href="javascript:;" class="addmyfav">
+                        <i class="icon-heart-o"></i>
+                        <span>加入常用功能</span>
+                    </a>
+                    <select class="selectpicker" data-width="150px" data-icon="icon-star-solid">
+                        <option data-hidden="true" data-icon="icon-star-solid" selected>我的常用功能</option>
+                        <option>Mustard</option>
+                        <option>Ketchup</option>
+                        <option>Relish</option>
+                    </select>
+                </h1>
+                <div class="edit-form">
+                    <!-- list -->
+                    <div class="tb-single-rwd">
+                        <div class="td hd"><span class="star">*</span> 具結地址</div>
+                        <div class="td">
+                            <div class="radio radio-inline radio-hide">
+                                <input type="radio" id="inlineRadio1" value="option1" name="radioInline" checked>
+                                <label for="inlineRadio1">全部​</label>
+                            </div>
+                            <div class="radio radio-inline radio-show">
+                                <input type="radio" id="inlineRadio2" value="option1" name="radioInline">
+                                <label for="inlineRadio2">自訂</label>
+                            </div>
+                            <div class="demo-date mt10 hide">
+                                
+                                <div class="form-group ">
+                                    <div class="row gap10">
+                                        <div class="col-md-3 col-sm-6 col-xs-6">
+                                            <select class="selectpicker" title="請選擇..." data-live-search="true" data-width="100%" data-size="5">
+                                                <option data-hidden="true"></option>
+                                                <option selected>台北市</option>
+                                                <option>新北市 </option>
+                                                <option>宜蘭縣</option>
+                                                <option>基隆市</option>
+                                                <option>桃園縣</option>
+                                                <option>新竹縣市</option>
+                                                <option>苗栗縣</option>
+                                                <option>台中市</option>
+                                                <option>彰化縣</option>
+                                                <option>南投縣</option>
+                                                <option>雲林縣</option>
+                                                <option>嘉義縣市</option>
+                                                <option>台南市</option>
+                                                <option>高雄市</option>
+                                                <option>屏東縣</option>
+                                                <option>台東縣</option>
+                                                <option>花蓮縣</option>
+                                                <option>澎湖縣</option>
+                                                <option>金門縣</option>
+                                                <option>連江縣</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-3 col-sm-6 col-xs-6">
+                                            <select class="selectpicker" title="請選擇..." data-live-search="true" data-width="100%" data-size="5">
+                                                <option data-hidden="true"></option>
+                                                <option>中正區</option>
+                                                <option>大同區</option>
+                                                <option>中山區</option>
+                                                <option>松山區</option>
+                                                <option>大安區</option>
+                                                <option>萬華區</option>
+                                                <option>信義區</option>
+                                                <option>士林區</option>
+                                                <option>北投區</option>
+                                                <option>內湖區</option>
+                                                <option selected>南港區</option>
+                                                <option>文山區</option>
+                                            </select>
+                                        </div>
+                                        <div class="clearfix mb10 visible-xs"></div>
+                                        <div class="col-md-6">
+                                            <input type="text" class="form-control" value=" ">
+                                        </div>
+                                    </div>
+                                    <span class="help-block">請填寫通訊地址</span>
+                                </div>
+                        
+                            </div>
+                        </div>
+                    </div>
+                    <!-- END list -->
+                    <div class="collapse in" id="form-cc1">
+                        <div class="tb-single-rwd">
+                            <div class="td hd">報驗義務人</div>
+                            <div class="td">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" value="" placeholder="統一編號​">
+                                    <span class="help-block">XXX</span>
+                                </div>
+                            </div>
+                            <div class="td hd">報驗案號</div>
+                            <div class="td">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" value="">
+                                    <span class="help-block">XXX</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="tb-single-rwd">
+                            <div class="td hd">具結日期</div>
+                            <div class="td">
+                                <div class="div-tb">
+                                    <div class="td wid_45per">
+                                    <div class="input-group date" >
+                                            <input type="text" class="datepicker form-control pull-right">
+                                            <div class="input-group-addon" onclick="$(this).prev().focus()">
+                                                <i class="icon-calendar-full"></i>
+                                            </div>
+                </div> 
+                                        </div>
+                                    <div class="td ct vmid">~</div>
+                                    <div class="td wid_45per">
+                                        <div class="input-group date" >
+                                            <input type="text" class="datepicker form-control pull-right">
+                                            <div class="input-group-addon" onclick="$(this).prev().focus()">
+                                                <i class="icon-calendar-full"></i>
+                                            </div>
+                </div> 
+                                        </div>
+                                </div> 
+                            </div>
+                            <div class="td hd">結案狀態</div>
+                            <div class="td">
+                                <select class="selectpicker" title="請選擇..." data-width="100%" data-size="5">
+                                    <option data-hidden="true"></option>
+                                    <option selected>市招名稱​ </option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="tb-single-rwd">
+                            <div class="td hd">排序方式</div>
+                            <div class="td col-3">
+                                <ul class="inline-block">
+                                    <li>
+                                        <select class="selectpicker" title="請選擇..." data-width="fit" data-size="5">
+                                            <option data-hidden="true"></option>
+                                            <option selected>市招名稱​ </option>
+                                        </select>
+                                    </li>
+                                    <li>
+                                        <div class="radio radio-inline">
+                                            <input type="radio" id="gg1" value="option1" name="radioInline" checked="">
+                                            <label for="gg1"> 由大到小​ </label>
+                                        </div>
+                                        <div class="radio radio-inline">
+        <input type="radio" id="gg2" value="option1" name="radioInline">
+        <label for="gg2"> 由小到大​ </label>
+    </div>
+                                </li>
+                            </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="clearfix mb20 visible-xs"></div>
+                    <a href="#form-cc1" class="btn btn-default btn-sm collapse-toggle " data-toggle="collapse" aria-expanded="true"><i></i>
+                        <span class="c-open">展開全部</span>
+                        <span class="c-close">收回內容</span>
+                    </a>
+                </div>
+                <div class="btn-area">
+                    <a href="javascript:;" class="btn btn-primary">清除​</a>
+                    <a href="javascript:;" class="btn btn-primary">查詢​</a>
+                </div>
+                <h2 class="table-tit"> <span>查詢清單​</span> </h2>
+                <div class="form">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="sr-only">查詢中</span>
+                    </div><span class="text-primary"> 查詢中...請稍後...</span><br />
+                    <span class="txt-left text-primary"><i class="icon-checkmark-circle"></i> 查詢共xxx筆</span><br/>
+                    <div class="spinner-border text-success" role="status">
+                        <span class="sr-only">查詢中</span>
+                    </div><span class="text-success"> 查詢中...請稍後...</span><br />
+                    <span class="txt-left text-success"><i class="icon-checkmark-circle"></i> 查詢共xxx筆</span>
+                </div>
+                
+                <div class="table-responsive rim has-foot">
+                    <table class="table  tb-multi">
+                        <thead>
+                            <tr>
+                                <th class="wid_50px">SN</th>
+                                <th>報驗案號<hr>具結時間</th>
+                                <th>公司名稱</th>
+                                <th>產品名稱</th>
+                                <th>一般案件申請事由​</th>
+                                <th width="200px">功能 </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>IFD07N31052401<br>2018/05/16</td>
+                                <td class="lt">吉瑞OOOOOO公司</td>
+                                <td class="lt">鯖魚</td>
+                                <td class="lt">易腐蔬果類或易變質之食品。</td>
+                                <td>
+                                    <a href="pass_detail.html" class="btn btn-primary-line" title="明細​ "><i class="icon-clipboard"></i> 明細​ </a>
+                                    <a href=".modal-delete" class="btn btn-primary-line" title="刪除​" data-toggle="modal"><i class="icon-trash"></i> 刪除​ </a>
+                                    <a href="javascript:;" class="btn btn-primary-line mt5" title="匯出工作記錄表 "><i class="icon-exit-up"></i> 匯出工作記錄表 </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>IFD07N31052401<br>2018/05/16</td>
+                                <td class="lt">翰王OOOOO公司</td>
+                                <td class="lt">海藻</td>
+                                <td class="lt">易腐蔬果類或易變質之食品。</td>
+                                <td>
+                                    <a href="pass_detail.html" class="btn btn-primary-line" title="明細​ "><i class="icon-clipboard"></i> 明細​ </a>
+                                    <a href=".modal-delete" class="btn btn-primary-line" title="刪除​" data-toggle="modal"><i class="icon-trash"></i> 刪除​ </a>
+                                    <a href="javascript:;" class="btn btn-primary-line mt5" title="匯出工作記錄表 "><i class="icon-exit-up"></i> 匯出工作記錄表 </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>IFD07N31052401<br>2018/05/16</td>
+                                <td class="lt">駿昇OOOOO公司</td>
+                                <td class="lt">燕仔</td>
+                                <td class="lt">易腐蔬果類或易變質之食品。</td>
+                                <td>
+                                    <a href="pass_detail.html" class="btn btn-primary-line" title="明細​ "><i class="icon-clipboard"></i> 明細​ </a>
+                                    <a href=".modal-delete" class="btn btn-primary-line" title="刪除​" data-toggle="modal"><i class="icon-trash"></i> 刪除​ </a>
+                                    <a href="javascript:;" class="btn btn-primary-line mt5" title="匯出工作記錄表 "><i class="icon-exit-up"></i> 匯出工作記錄表 </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                
+                    <div class="paginator div-tb">
+                        <div class="td wid_80px">
+                            <div class="btn-group">
+                                <button class="btn btn-sm"><i class="icon-first-page"></i></button>
+                                <button class="btn btn-sm"><i class=" icon-chevron-left"></i></button>
+                            </div>
+                        </div>
+                        <div class="td ct">
+                            <span class="hidden-xs">第</span>
+                            <select class="selectpicker" data-width="50px">
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                            </select>
+                            <span class="hidden-xs">/ </span> <span class="p-info hidden-xs">3</span><span class="hidden-xs">頁，每頁</span>
+                            <select class="selectpicker hidden-xs" data-width="60px">
+                                <option>10</option>
+                                <option>20</option>
+                                <option>30</option>
+                                <option>40</option>
+                            </select>
+                            <span class="hidden-xs"> 筆 ，共24筆</span>
+                        </div>
+                        <div class="td rt wid_80px">
+                            <div class="btn-group">
+                                <button class="btn  btn-sm"><i class="icon-chevron-right"></i></button>
+                                <button class="btn  btn-sm"><i class="icon-last-page"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- main-container -->
+    <div id="footer">
+        <!-- load-float-bar -->
+    </div>
+    <div class="load-pop"></div>
+    <script src="../../inc/js/jquery.min.js"></script>
+    <script src="../../inc/plugin/bootstrap/bootstrap.min.js"></script>
+    <script src="../../inc/plugin/bootstrap-select/js/bootstrap-select.min.js"></script>
+    <!--<script src="../../inc/plugin/datepicker/bootstrap-datepicker.js"></script>-->
+    <script src="../../inc/js/base.js"></script>
+    <script src="../../../pmds/js/bootstrap-datepicker.js"></script>
+    <script>
+        // very simple to use!
+    $(document).ready(function() {
+        setTimeout(function() {
+            $(".tsb-5").removeClass("collapsed");
+            // $("#accordion1").addClass("in");
+            // $(".panel.m3-2 a").removeClass("collapsed").addClass("active");
+            // $(".panel.m3-2 a").removeClass("collapsed").next(".panel-collapse").addClass("in");
+            $("#side-menu-1").siblings().removeClass("active in");
+            $("#side-menu-1").addClass("active in");
+            // $(".m3-2-1").addClass("active")
+        }, 500);
+        // $(".load-Buyer_wishlist").load("Buyer_wishlist.html");
+
+        //$(".load-pop").load("delete_pop.html");
+        date_picker_fun();
+        radio_toggle();
+        file_upload();
+         $('select[name=selValue]').on('change', function(){
+                var selected = $(this).find("option:selected").val();
+                // alert(selected);
+                if(selected=="pop"){
+                  $('.modal-detail').modal('show');
+                }
+            });
+
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+	<!-- EF Runtime content -->
+	<edmx:Runtime>
+		<!-- SSDL content -->
+		<edmx:StorageModels>
+			<Schema Namespace="PRSModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+				<EntityContainer Name="PRSModelStoreContainer" annotation:LazyLoadingEnabled="true" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator">
+					<EntitySet Name="RD測試分析結果紀錄表" EntityType="PRSModel.Store.RD測試分析結果紀錄表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="RD測試分析結果紀錄表_附件" EntityType="PRSModel.Store.RD測試分析結果紀錄表_附件" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="RD測試分析項目表" EntityType="PRSModel.Store.RD測試分析項目表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="RD製程實驗紀錄表" EntityType="PRSModel.Store.RD製程實驗紀錄表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="系統_登出入LOG紀錄" EntityType="PRSModel.Store.系統_登出入LOG紀錄" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="使用者資料表" EntityType="PRSModel.Store.使用者資料表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="固化行程選項" EntityType="PRSModel.Store.固化行程選項" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="固化結果" EntityType="PRSModel.Store.固化結果" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="客戶管理維護" EntityType="PRSModel.Store.客戶管理維護" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="記錄_系統錯誤記錄表" EntityType="PRSModel.Store.記錄_系統錯誤記錄表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="基材選項" EntityType="PRSModel.Store.基材選項" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="膠材類別維護" EntityType="PRSModel.Store.膠材類別維護" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="產品原料表" EntityType="PRSModel.Store.產品原料表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="產品資料表" EntityType="PRSModel.Store.產品資料表" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="測試條件選項" EntityType="PRSModel.Store.測試條件選項" store:Type="Tables" Schema="dbo" />
+					<EntitySet Name="應用目的表" EntityType="PRSModel.Store.應用目的表" store:Type="Tables" Schema="dbo" />
+				</EntityContainer>
+				<EntityType Name="RD測試分析結果紀錄表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="實驗記錄表主鍵" Type="int" />
+					<Property Name="日期" Type="datetime" />
+					<Property Name="溫度" Type="nvarchar" MaxLength="5" />
+					<Property Name="濕度" Type="nvarchar" MaxLength="5" />
+					<Property Name="主類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="次類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="子類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="產品類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="實驗編號" Type="nvarchar" MaxLength="20" />
+					<Property Name="測試分析結果" Type="nvarchar(max)" />
+					<Property Name="建立人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="建立時間" Type="datetime" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="應用目的" Type="nvarchar" MaxLength="300" />
+					<Property Name="產品編號" Type="nvarchar" MaxLength="100" />
+					<Property Name="備註" Type="nvarchar(max)" />
+					<Property Name="配方編號" Type="nvarchar" MaxLength="30" />
+					<Property Name="等級" Type="nvarchar" MaxLength="5" />
+				</EntityType>
+				<EntityType Name="RD測試分析結果紀錄表_附件">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="分析紀錄表主鍵" Type="int" />
+					<Property Name="對應物件名稱" Type="nvarchar" MaxLength="300" />
+					<Property Name="檔案名稱" Type="nvarchar" MaxLength="300" />
+					<Property Name="檔案類型" Type="nvarchar" MaxLength="100" />
+					<Property Name="檔案內容" Type="varbinary(max)" />
+					<Property Name="上傳人員" Type="nvarchar" MaxLength="100" />
+					<Property Name="上傳時間" Type="datetime" />
+				</EntityType>
+
+				<EntityType Name="RD測試分析項目表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="特性項目" Type="nvarchar" MaxLength="100" />
+					<Property Name="英文代碼" Type="nvarchar" MaxLength="100" />
+					<Property Name="類別E" Type="nvarchar" MaxLength="5" />
+					<Property Name="類別O" Type="nvarchar" MaxLength="5" />
+					<Property Name="類別PU" Type="nvarchar" MaxLength="5" />
+					<Property Name="類別S1" Type="nvarchar" MaxLength="5" />
+					<Property Name="類別S2" Type="nvarchar" MaxLength="5" />
+					<Property Name="類別SG" Type="nvarchar" MaxLength="5" />
+					<Property Name="類別UV" Type="nvarchar" MaxLength="5" />
+					<Property Name="使用機器方法" Type="nvarchar" MaxLength="100" />
+					<Property Name="註解" Type="nvarchar" MaxLength="500" />
+					<Property Name="建立時間" Type="datetime" />
+					<Property Name="建立人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+				</EntityType>
+
+				<EntityType Name="RD製程實驗紀錄表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="日期" Type="datetime" />
+					<Property Name="溫度" Type="nvarchar" MaxLength="5" />
+					<Property Name="濕度" Type="nvarchar" MaxLength="5" />
+					<Property Name="主類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="次類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="子類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="實驗編號" Type="nvarchar" MaxLength="20" />
+					<Property Name="實驗步驟" Type="nvarchar(max)" />
+					<Property Name="建立人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="建立時間" Type="datetime" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="應用目的" Type="nvarchar" MaxLength="300" />
+					<Property Name="產品編號" Type="nvarchar" MaxLength="100" />
+					<Property Name="備註" Type="nvarchar" MaxLength="500" />
+					<Property Name="配方編號" Type="nvarchar" MaxLength="30" />
+				</EntityType>
+
+				<EntityType Name="系統_登出入LOG紀錄">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="登入帳號" Type="nvarchar" MaxLength="60" />
+					<Property Name="登入類型" Type="nvarchar" MaxLength="2" />
+					<Property Name="登入時間" Type="datetime" />
+					<Property Name="登入IP" Type="nvarchar" MaxLength="15" />
+				</EntityType>
+				<EntityType Name="使用者資料表">
+					<Key>
+						<PropertyRef Name="使用者編號" />
+					</Key>
+					<Property Name="使用者編號" Type="nvarchar" Nullable="false" />
+					<Property Name="姓名" Type="nvarchar" MaxLength="60" />
+					<Property Name="帳號" Type="nvarchar" MaxLength="60" />
+					<Property Name="密碼" Type="nvarchar" MaxLength="100" />
+					<Property Name="使用權限" Type="nvarchar" MaxLength="500" />
+					<Property Name="縣市" Type="nvarchar" MaxLength="50" />
+					<Property Name="部門" Type="nvarchar" MaxLength="5" />
+					<Property Name="單位名稱" Type="nvarchar" MaxLength="60" />
+					<Property Name="分機" Type="nvarchar" MaxLength="20" />
+					<Property Name="EMAIL" Type="nvarchar" MaxLength="50" />
+					<Property Name="建立時間" Type="datetime" />
+					<Property Name="建立人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="是否停用" Type="char" MaxLength="1" />
+				</EntityType>
+				<EntityType Name="固化行程選項">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="主類別" Type="nvarchar" MaxLength="20" />
+					<Property Name="固化條件" Type="nvarchar(max)" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="200" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="50" />
+					<Property Name="修改時間" Type="datetime" />
+				</EntityType>
+				<EntityType Name="固化結果">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="外觀結果" Type="nvarchar" MaxLength="200" />
+					<Property Name="子項目" Type="nvarchar" MaxLength="200" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="200" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="50" />
+					<Property Name="修改時間" Type="datetime" />
+				</EntityType>
+				<EntityType Name="客戶管理維護">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="編號" Type="nvarchar" MaxLength="60" />
+					<Property Name="名稱" Type="nvarchar" MaxLength="60" />
+					<Property Name="電話" Type="nvarchar" MaxLength="60" />
+					<Property Name="地址" Type="nvarchar" MaxLength="200" />
+					<Property Name="職稱" Type="nvarchar" MaxLength="60" />
+					<Property Name="接洽人" Type="nvarchar" MaxLength="60" />
+					<Property Name="是否刪除" Type="nvarchar" MaxLength="2" />
+					<Property Name="建立時間" Type="datetime" />
+					<Property Name="建立人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="備註" Type="nvarchar" MaxLength="500" />
+				</EntityType>
+
+
+				<EntityType Name="記錄_系統錯誤記錄表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="錯誤功能" Type="nvarchar" MaxLength="50" />
+					<Property Name="記錄時間" Type="datetime" />
+					<Property Name="功能說明" Type="nvarchar(max)" />
+					<Property Name="錯誤訊息" Type="nvarchar(max)" />
+					<Property Name="錯誤行數" Type="nvarchar(max)" />
+					<Property Name="其他備註" Type="nvarchar" MaxLength="255" />
+				</EntityType>
+
+				<EntityType Name="基材選項">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="類型" Type="int" />
+					<Property Name="材料" Type="nvarchar" MaxLength="200" />
+					<Property Name="英文代碼" Type="nvarchar" MaxLength="200" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="200" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="50" />
+					<Property Name="修改時間" Type="datetime" />
+				</EntityType>
+
+				<EntityType Name="膠材類別維護">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="主類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="次類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="子類別" Type="nvarchar" MaxLength="30" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="500" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+				</EntityType>
+				<EntityType Name="產品原料表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="編號" Type="nvarchar" MaxLength="100" />
+					<Property Name="名稱" Type="nvarchar" MaxLength="100" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="300" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="是否刪除" Type="nvarchar" MaxLength="2" />
+					<Property Name="主類別" Type="nvarchar" MaxLength="300" />
+					<Property Name="次類別" Type="nvarchar" MaxLength="300" />
+					<Property Name="規格" Type="nvarchar" MaxLength="200" />
+					<Property Name="檔案名稱" Type="nvarchar" MaxLength="300" />
+				</EntityType>
+				<EntityType Name="產品資料表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="編號" Type="nvarchar" MaxLength="100" />
+					<Property Name="名稱" Type="nvarchar" MaxLength="100" />
+					<Property Name="排序" Type="int" />
+					<Property Name="應用狀況" Type="nvarchar" MaxLength="300" />
+					<Property Name="備註" Type="nvarchar" MaxLength="300" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+					<Property Name="是否刪除" Type="nvarchar" MaxLength="2" />
+				</EntityType>
+				<EntityType Name="測試條件選項">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="測試項目" Type="nvarchar" MaxLength="200" />
+					<Property Name="測試子項目" Type="nvarchar(max)" />
+					<Property Name="英文代碼" Type="nvarchar" MaxLength="200" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="200" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="50" />
+					<Property Name="修改時間" Type="datetime" />
+				</EntityType>
+				<EntityType Name="應用目的表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Name="主鍵" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+					<Property Name="應用目的" Type="nvarchar" MaxLength="300" />
+					<Property Name="排序" Type="int" />
+					<Property Name="備註" Type="nvarchar" MaxLength="300" />
+					<Property Name="修改人員" Type="nvarchar" MaxLength="60" />
+					<Property Name="修改時間" Type="datetime" />
+				</EntityType>
+
+			</Schema>
+		</edmx:StorageModels>
+		<!-- CSDL content -->
+		<edmx:ConceptualModels>
+			<Schema Namespace="PRSModel" Alias="Self" xmlns="http://schemas.microsoft.com/ado/2009/11/edm" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation">
+				<EntityContainer Name="PRSEntities" annotation:LazyLoadingEnabled="true" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation">
+					<EntitySet Name="RD測試分析結果紀錄表" EntityType="PRSModel.RD測試分析結果紀錄表" />
+					<EntitySet Name="RD測試分析結果紀錄表_附件" EntityType="PRSModel.RD測試分析結果紀錄表_附件" />
+					<EntitySet Name="RD測試分析項目表" EntityType="PRSModel.RD測試分析項目表" />
+					<EntitySet Name="RD製程實驗紀錄表" EntityType="PRSModel.RD製程實驗紀錄表" />
+					<EntitySet Name="系統_登出入LOG紀錄" EntityType="PRSModel.系統_登出入LOG紀錄" />
+					<EntitySet Name="使用者資料表" EntityType="PRSModel.使用者資料表" />
+					<EntitySet Name="固化行程選項" EntityType="PRSModel.固化行程選項" />
+					<EntitySet Name="固化結果" EntityType="PRSModel.固化結果" />
+					<EntitySet Name="客戶管理維護" EntityType="PRSModel.客戶管理維護" />
+					<EntitySet Name="記錄_系統錯誤記錄表" EntityType="PRSModel.記錄_系統錯誤記錄表" />
+					<EntitySet Name="基材選項" EntityType="PRSModel.基材選項" />
+					<EntitySet Name="膠材類別維護" EntityType="PRSModel.膠材類別維護" />
+					<EntitySet Name="產品原料表" EntityType="PRSModel.產品原料表" />
+					<EntitySet Name="產品資料表" EntityType="PRSModel.產品資料表" />
+					<EntitySet Name="測試條件選項" EntityType="PRSModel.測試條件選項" />
+					<EntitySet Name="應用目的表" EntityType="PRSModel.應用目的表" />
+				</EntityContainer>
+				<EntityType Name="RD測試分析結果紀錄表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="Int32" Name="實驗記錄表主鍵" />
+					<Property Type="DateTime" Name="日期" />
+					<Property Type="String" Name="溫度" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="濕度" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="產品類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="主類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="次類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="子類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="實驗編號" MaxLength="20" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="測試分析結果" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="建立人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="建立時間" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="應用目的" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="產品編號" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="備註" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="配方編號" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="等級" MaxLength="5" FixedLength="false" Unicode="true" />
+				</EntityType>
+				<EntityType Name="RD測試分析結果紀錄表_附件">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="Int32" Name="分析紀錄表主鍵" />
+					<Property Type="String" Name="對應物件名稱" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="檔案名稱" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="檔案類型" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="Binary" Name="檔案內容" MaxLength="Max" FixedLength="false" />
+					<Property Type="String" Name="上傳人員" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="上傳時間" />
+				</EntityType>
+
+				<EntityType Name="RD測試分析項目表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="特性項目" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="英文代碼" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別E" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別O" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別PU" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別S1" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別S2" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別SG" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="類別UV" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="使用機器方法" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="註解" MaxLength="500" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="建立時間" />
+					<Property Type="String" Name="建立人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+				</EntityType>
+
+				<EntityType Name="RD製程實驗紀錄表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="DateTime" Name="日期" />
+					<Property Type="String" Name="溫度" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="濕度" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="主類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="次類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="子類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="實驗編號" MaxLength="20" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="實驗步驟" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="建立人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="建立時間" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="應用目的" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="產品編號" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="備註" MaxLength="500" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="配方編號" MaxLength="30" FixedLength="false" Unicode="true" />
+				</EntityType>
+
+				<EntityType Name="系統_登出入LOG紀錄">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="登入帳號" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="登入類型" MaxLength="2" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="登入時間" />
+					<Property Type="String" Name="登入IP" MaxLength="15" FixedLength="false" Unicode="true" />
+				</EntityType>
+
+				<EntityType Name="使用者資料表">
+					<Key>
+						<PropertyRef Name="使用者編號" />
+					</Key>
+					<Property Type="String" Name="使用者編號"  MaxLength="60" FixedLength="false" Unicode="true" Nullable="false" />
+					<Property Type="String" Name="姓名" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="帳號" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="密碼" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="使用權限" MaxLength="500" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="縣市" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="部門" MaxLength="5" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="單位名稱" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="分機" MaxLength="20" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="EMAIL" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="建立時間" />
+					<Property Type="String" Name="建立人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="是否停用" MaxLength="1" FixedLength="false" Unicode="true" />
+				</EntityType>
+
+				<EntityType Name="固化行程選項">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="主類別" MaxLength="20" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="固化條件" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+				</EntityType>
+				<EntityType Name="固化結果">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="外觀結果" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="子項目" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+				</EntityType>
+				<EntityType Name="客戶管理維護">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="編號" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="名稱" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="電話" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="地址" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="職稱" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="接洽人" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="是否刪除" MaxLength="2" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="建立時間" />
+					<Property Type="String" Name="建立人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="備註" MaxLength="500" FixedLength="false" Unicode="true" />
+				</EntityType>
+
+
+				<EntityType Name="記錄_系統錯誤記錄表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="錯誤功能" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="記錄時間" />
+					<Property Type="String" Name="功能說明" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="錯誤訊息" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="錯誤行數" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="其他備註" MaxLength="255" FixedLength="false" Unicode="true" />
+				</EntityType>
+
+				<EntityType Name="基材選項">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="Int32" Name="類型" />
+					<Property Type="String" Name="材料" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="英文代碼" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+				</EntityType>
+				<EntityType Name="膠材類別維護">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="主類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="次類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="子類別" MaxLength="30" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="500" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+				</EntityType>
+				<EntityType Name="產品原料表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="編號" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="名稱" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="是否刪除" MaxLength="2" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="主類別" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="次類別" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="規格" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="檔案名稱" MaxLength="300" FixedLength="false" Unicode="true" />
+				</EntityType>
+				<EntityType Name="產品資料表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="編號" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="名稱" MaxLength="100" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="應用狀況" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="備註" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+					<Property Type="String" Name="是否刪除" MaxLength="2" FixedLength="false" Unicode="true" />
+				</EntityType>
+				<EntityType Name="測試條件選項">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="測試項目" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="測試子項目" MaxLength="Max" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="英文代碼" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="200" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="50" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+				</EntityType>
+				<EntityType Name="應用目的表">
+					<Key>
+						<PropertyRef Name="主鍵" />
+					</Key>
+					<Property Type="Int32" Name="主鍵" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+					<Property Type="String" Name="應用目的" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="Int32" Name="排序" />
+					<Property Type="String" Name="備註" MaxLength="300" FixedLength="false" Unicode="true" />
+					<Property Type="String" Name="修改人員" MaxLength="60" FixedLength="false" Unicode="true" />
+					<Property Type="DateTime" Name="修改時間" />
+				</EntityType>
+			</Schema>
+		</edmx:ConceptualModels>
+		<!-- C-S mapping content -->
+		<edmx:Mappings>
+			<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+				<EntityContainerMapping StorageEntityContainer="PRSModelStoreContainer" CdmEntityContainer="PRSEntities">
+					<EntitySetMapping Name="RD測試分析結果紀錄表">
+						<EntityTypeMapping TypeName="PRSModel.RD測試分析結果紀錄表">
+							<MappingFragment StoreEntitySet="RD測試分析結果紀錄表">
+								<ScalarProperty Name="等級" ColumnName="等級" />
+								<ScalarProperty Name="配方編號" ColumnName="配方編號" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="產品編號" ColumnName="產品編號" />
+								<ScalarProperty Name="應用目的" ColumnName="應用目的" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="建立時間" ColumnName="建立時間" />
+								<ScalarProperty Name="建立人員" ColumnName="建立人員" />
+								<ScalarProperty Name="測試分析結果" ColumnName="測試分析結果" />
+								<ScalarProperty Name="實驗編號" ColumnName="實驗編號" />
+								<ScalarProperty Name="產品類別" ColumnName="產品類別" />
+								<ScalarProperty Name="子類別" ColumnName="子類別" />
+								<ScalarProperty Name="次類別" ColumnName="次類別" />
+								<ScalarProperty Name="主類別" ColumnName="主類別" />
+								<ScalarProperty Name="濕度" ColumnName="濕度" />
+								<ScalarProperty Name="溫度" ColumnName="溫度" />
+								<ScalarProperty Name="日期" ColumnName="日期" />
+								<ScalarProperty Name="實驗記錄表主鍵" ColumnName="實驗記錄表主鍵" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="RD測試分析結果紀錄表_附件">
+						<EntityTypeMapping TypeName="PRSModel.RD測試分析結果紀錄表_附件">
+							<MappingFragment StoreEntitySet="RD測試分析結果紀錄表_附件">
+								<ScalarProperty Name="上傳時間" ColumnName="上傳時間" />
+								<ScalarProperty Name="上傳人員" ColumnName="上傳人員" />
+								<ScalarProperty Name="檔案內容" ColumnName="檔案內容" />
+								<ScalarProperty Name="檔案類型" ColumnName="檔案類型" />
+								<ScalarProperty Name="檔案名稱" ColumnName="檔案名稱" />
+								<ScalarProperty Name="對應物件名稱" ColumnName="對應物件名稱" />
+								<ScalarProperty Name="分析紀錄表主鍵" ColumnName="分析紀錄表主鍵" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+
+					<EntitySetMapping Name="RD測試分析項目表">
+						<EntityTypeMapping TypeName="PRSModel.RD測試分析項目表">
+							<MappingFragment StoreEntitySet="RD測試分析項目表">
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="建立人員" ColumnName="建立人員" />
+								<ScalarProperty Name="建立時間" ColumnName="建立時間" />
+								<ScalarProperty Name="註解" ColumnName="註解" />
+								<ScalarProperty Name="使用機器方法" ColumnName="使用機器方法" />
+								<ScalarProperty Name="類別UV" ColumnName="類別UV" />
+								<ScalarProperty Name="類別SG" ColumnName="類別SG" />
+								<ScalarProperty Name="類別S2" ColumnName="類別S2" />
+								<ScalarProperty Name="類別S1" ColumnName="類別S1" />
+								<ScalarProperty Name="類別PU" ColumnName="類別PU" />
+								<ScalarProperty Name="類別O" ColumnName="類別O" />
+								<ScalarProperty Name="類別E" ColumnName="類別E" />
+								<ScalarProperty Name="英文代碼" ColumnName="英文代碼" />
+								<ScalarProperty Name="特性項目" ColumnName="特性項目" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+
+					<EntitySetMapping Name="RD製程實驗紀錄表">
+						<EntityTypeMapping TypeName="PRSModel.RD製程實驗紀錄表">
+							<MappingFragment StoreEntitySet="RD製程實驗紀錄表">
+								<ScalarProperty Name="配方編號" ColumnName="配方編號" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="產品編號" ColumnName="產品編號" />
+								<ScalarProperty Name="應用目的" ColumnName="應用目的" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="建立時間" ColumnName="建立時間" />
+								<ScalarProperty Name="建立人員" ColumnName="建立人員" />
+								<ScalarProperty Name="實驗步驟" ColumnName="實驗步驟" />
+								<ScalarProperty Name="實驗編號" ColumnName="實驗編號" />
+								<ScalarProperty Name="子類別" ColumnName="子類別" />
+								<ScalarProperty Name="次類別" ColumnName="次類別" />
+								<ScalarProperty Name="主類別" ColumnName="主類別" />
+								<ScalarProperty Name="濕度" ColumnName="濕度" />
+								<ScalarProperty Name="溫度" ColumnName="溫度" />
+								<ScalarProperty Name="日期" ColumnName="日期" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+
+					<EntitySetMapping Name="系統_登出入LOG紀錄">
+						<EntityTypeMapping TypeName="PRSModel.系統_登出入LOG紀錄">
+							<MappingFragment StoreEntitySet="系統_登出入LOG紀錄">
+								<ScalarProperty Name="登入IP" ColumnName="登入IP" />
+								<ScalarProperty Name="登入時間" ColumnName="登入時間" />
+								<ScalarProperty Name="登入類型" ColumnName="登入類型" />
+								<ScalarProperty Name="登入帳號" ColumnName="登入帳號" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+
+					<EntitySetMapping Name="使用者資料表">
+						<EntityTypeMapping TypeName="PRSModel.使用者資料表">
+							<MappingFragment StoreEntitySet="使用者資料表">
+								<ScalarProperty Name="是否停用" ColumnName="是否停用" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="建立人員" ColumnName="建立人員" />
+								<ScalarProperty Name="建立時間" ColumnName="建立時間" />
+								<ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+								<ScalarProperty Name="分機" ColumnName="分機" />
+								<ScalarProperty Name="單位名稱" ColumnName="單位名稱" />
+								<ScalarProperty Name="部門" ColumnName="部門" />
+								<ScalarProperty Name="縣市" ColumnName="縣市" />
+								<ScalarProperty Name="使用權限" ColumnName="使用權限" />
+								<ScalarProperty Name="密碼" ColumnName="密碼" />
+								<ScalarProperty Name="帳號" ColumnName="帳號" />
+								<ScalarProperty Name="姓名" ColumnName="姓名" />
+								<ScalarProperty Name="使用者編號" ColumnName="使用者編號" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="固化行程選項">
+						<EntityTypeMapping TypeName="PRSModel.固化行程選項">
+							<MappingFragment StoreEntitySet="固化行程選項">
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="固化條件" ColumnName="固化條件" />
+								<ScalarProperty Name="主類別" ColumnName="主類別" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="固化結果">
+						<EntityTypeMapping TypeName="PRSModel.固化結果">
+							<MappingFragment StoreEntitySet="固化結果">
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="子項目" ColumnName="子項目" />
+								<ScalarProperty Name="外觀結果" ColumnName="外觀結果" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="客戶管理維護">
+						<EntityTypeMapping TypeName="PRSModel.客戶管理維護">
+							<MappingFragment StoreEntitySet="客戶管理維護">
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="建立人員" ColumnName="建立人員" />
+								<ScalarProperty Name="建立時間" ColumnName="建立時間" />
+								<ScalarProperty Name="是否刪除" ColumnName="是否刪除" />
+								<ScalarProperty Name="接洽人" ColumnName="接洽人" />
+								<ScalarProperty Name="職稱" ColumnName="職稱" />
+								<ScalarProperty Name="地址" ColumnName="地址" />
+								<ScalarProperty Name="電話" ColumnName="電話" />
+								<ScalarProperty Name="名稱" ColumnName="名稱" />
+								<ScalarProperty Name="編號" ColumnName="編號" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+
+
+					<EntitySetMapping Name="記錄_系統錯誤記錄表">
+						<EntityTypeMapping TypeName="PRSModel.記錄_系統錯誤記錄表">
+							<MappingFragment StoreEntitySet="記錄_系統錯誤記錄表">
+								<ScalarProperty Name="其他備註" ColumnName="其他備註" />
+								<ScalarProperty Name="錯誤行數" ColumnName="錯誤行數" />
+								<ScalarProperty Name="錯誤訊息" ColumnName="錯誤訊息" />
+								<ScalarProperty Name="功能說明" ColumnName="功能說明" />
+								<ScalarProperty Name="記錄時間" ColumnName="記錄時間" />
+								<ScalarProperty Name="錯誤功能" ColumnName="錯誤功能" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+
+					<EntitySetMapping Name="基材選項">
+						<EntityTypeMapping TypeName="PRSModel.基材選項">
+							<MappingFragment StoreEntitySet="基材選項">
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="英文代碼" ColumnName="英文代碼" />
+								<ScalarProperty Name="材料" ColumnName="材料" />
+								<ScalarProperty Name="類型" ColumnName="類型" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="膠材類別維護">
+						<EntityTypeMapping TypeName="PRSModel.膠材類別維護">
+							<MappingFragment StoreEntitySet="膠材類別維護">
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="子類別" ColumnName="子類別" />
+								<ScalarProperty Name="次類別" ColumnName="次類別" />
+								<ScalarProperty Name="主類別" ColumnName="主類別" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="產品原料表">
+						<EntityTypeMapping TypeName="PRSModel.產品原料表">
+							<MappingFragment StoreEntitySet="產品原料表">
+								<ScalarProperty Name="檔案名稱" ColumnName="檔案名稱" />
+								<ScalarProperty Name="規格" ColumnName="規格" />
+								<ScalarProperty Name="次類別" ColumnName="次類別" />
+								<ScalarProperty Name="主類別" ColumnName="主類別" />
+								<ScalarProperty Name="是否刪除" ColumnName="是否刪除" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="名稱" ColumnName="名稱" />
+								<ScalarProperty Name="編號" ColumnName="編號" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="產品資料表">
+						<EntityTypeMapping TypeName="PRSModel.產品資料表">
+							<MappingFragment StoreEntitySet="產品資料表">
+								<ScalarProperty Name="是否刪除" ColumnName="是否刪除" />
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="應用狀況" ColumnName="應用狀況" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="名稱" ColumnName="名稱" />
+								<ScalarProperty Name="編號" ColumnName="編號" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="測試條件選項">
+						<EntityTypeMapping TypeName="PRSModel.測試條件選項">
+							<MappingFragment StoreEntitySet="測試條件選項">
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="英文代碼" ColumnName="英文代碼" />
+								<ScalarProperty Name="測試子項目" ColumnName="測試子項目" />
+								<ScalarProperty Name="測試項目" ColumnName="測試項目" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+					<EntitySetMapping Name="應用目的表">
+						<EntityTypeMapping TypeName="PRSModel.應用目的表">
+							<MappingFragment StoreEntitySet="應用目的表">
+								<ScalarProperty Name="修改時間" ColumnName="修改時間" />
+								<ScalarProperty Name="修改人員" ColumnName="修改人員" />
+								<ScalarProperty Name="備註" ColumnName="備註" />
+								<ScalarProperty Name="排序" ColumnName="排序" />
+								<ScalarProperty Name="應用目的" ColumnName="應用目的" />
+								<ScalarProperty Name="主鍵" ColumnName="主鍵" />
+							</MappingFragment>
+						</EntityTypeMapping>
+					</EntitySetMapping>
+				</EntityContainerMapping>
+			</Mapping>
+		</edmx:Mappings>
+	</edmx:Runtime>
+	<!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+	<Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+		<Connection>
+			<DesignerInfoPropertySet>
+				<DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+			</DesignerInfoPropertySet>
+		</Connection>
+		<Options>
+			<DesignerInfoPropertySet>
+				<DesignerProperty Name="ValidateOnBuild" Value="true" />
+				<DesignerProperty Name="EnablePluralization" Value="False" />
+				<DesignerProperty Name="IncludeForeignKeysInModel" Value="False" />
+			</DesignerInfoPropertySet>
+		</Options>
+		<!-- Diagram content (shape and connector positions) -->
+		<Diagrams>
+			<Diagram Name="PRSPCO" ZoomLevel="50">
+				<EntityTypeShape EntityType="PRSModel.RD測試分析結果紀錄表" Width="1.5" PointX="27.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.RD測試分析結果紀錄表_附件" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.RD測試分析項目表" Width="1.5" PointX="28.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.RD製程實驗紀錄表" Width="1.5" PointX="29.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.系統_登出入LOG紀錄" Width="1.5" PointX="30.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.使用者資料表" Width="1.5" PointX="31.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.固化行程選項" Width="1.5" PointX="32.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.固化結果" Width="1.5" PointX="33.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.客戶管理維護" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.記錄_系統錯誤記錄表" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.基材選項" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.膠材類別維護" Width="1.5" PointX="35.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.產品原料表" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.產品資料表" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.測試條件選項" Width="1.5" PointX="36.75" PointY="51.75" Height="12.406067708333325" />
+				<EntityTypeShape EntityType="PRSModel.應用目的表" Width="1.5" PointX="34.75" PointY="51.75" Height="12.406067708333325" />
+			</Diagram>
+		</Diagrams>
+	</Designer>
+</edmx:Edmx>

@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<head>
+    <meta charset="utf-8">
+    <title>FDA-PMDS 產品通路管理資訊系統</title>
+    <!--SEO Meta Tags-->
+    <meta name="description" content="FDA-PMDS 產品通路管理資訊系統" />
+    <meta name="keywords" content="FDA-PMDS 產品通路管理資訊系統" />
+    <meta name="author" content="FDA-PMDS 產品通路管理資訊系統" />
+    <!--Mobile Specific Meta Tag-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <!--Favicon-->
+    <link href="../../inc/img/favicon.ico" rel="icon" />
+    <!--Master Slider Styles-->
+    <!-- menu -->
+    <link href="../../inc/plugin/bootstrap/bootstrap.css" rel="stylesheet">
+    <link href="../../inc/css/icomoon/style.css" rel="stylesheet">
+    <link href="../../inc/plugin/bootstrap-select/css/bootstrap-select.css" rel="stylesheet">
+    <link href="../../inc/plugin/owl-carousel/owl.carousel.css" rel="stylesheet">
+    <link href="../../inc/css/cf-layout-blue.css" rel="stylesheet">
+    <link href="../../inc/css/animate.css" rel="stylesheet">
+	<script src="../../inc/js/jquery.min.js"></script>
+    <script src="../../inc/plugin/bootstrap/bootstrap.min.js"></script>
+    <script src="../../inc/plugin/bootstrap-select/js/bootstrap-select.min.js"></script>
+    <script src="../../inc/plugin/owl-carousel/owl.carousel.js"></script>
+    <script src="../../inc/js/base.js"></script>
+</head>
+<!--Body-->
+
+<body class="has-rwd">
+    <div class="header">
+<div class="container">
+    <a href="../../html/sample/sample-title.html" class="logo"></a>
+    <span class="test-site">測試台</span>
+    <ul class="top-nav">
+    <li><a href="../../html/wellcom/main.html" data-toggle="tooltip" data-placement="bottom" title="回首頁"><i class="icon-home"></i></a></li>
+        <li><a href="../../index.html"><i class="icon-logout"  data-toggle="tooltip" data-placement="bottom" data-container="body" title="登出"></i></a></li>
+    </ul>
+    <!-- <span class="wellcom">自動登出: 12:33​</span> -->
+
+     <div class="input-group btn-reload">
+                <span class="input-group-addon">自動登出<i>12:33​</i></span>
+                <div class="input-group-btn">
+                  <button type="button" class="btn"><i class="icon-undo"></i></button>
+                </div>
+              </div>
+    <select class="selectpicker hidden-xs hidden-sm"  title="請選擇..."  onchange="location = this.value;">
+                                <option data-hidden="true"></option>
+                                <option selected value="javascript:;">產品通路便捷稽查作業平台​</option>
+                                <option value="javascript:;">產品通路查詢平台(歷史區)</option>
+                                <option value="javascript:;">違規廣告民眾查詢系統</option>
+                                <option value="javascript:;">**違規廣告管理系統**</option>
+                                <option value="javascript:;">全國法規資料庫</option>
+                                <option value="javascript:;">食品法規查詢</option>
+                                <option value="javascript:;">公共衛生資訊入口網</option>
+                                <option value="javascript:;">食品藥物管理署公告事項</option>
+                                <option value="javascript:;">商工登記資料公示查詢系統</option>
+                                <option value="javascript:;">營業(稅籍)登記資料公示查詢</option>
+                                <option value="javascript:;">可供食品使用原料一覽表</option>
+                                <option value="javascript:;">線上教學專區</option>
+                                <option value="javascript:;">食品消費紅綠燈 </option>
+                                </select>
+    <div class="mobile-menu-toggle">
+    <a href="javascript:;" class="toggle-open"></a>
+    <a href="javascript:;" class="toggle-close hide"></a>
+    </div>
+    </div>
+<!-- container -->
+</div>
+    
+
+<script>
+$(document).ready(function() {
+    contentHeight();
+    side_memu_toggle();
+    $('[data-toggle="tooltip"]').tooltip();
+    $('.selectpicker').selectpicker('refresh');
+
+});
+
+</script>
+    <div class="main-container ">
+        <div id="cframe">
+            
+<div class="side-menu-hold tab-content">
+<div class="side-menu-title">
+<span>主選單</span>
+<a href="javascript:;" class="side-memu-toggle "><i></i></a>
+<select class="selectpicker"  title="請選擇..." data-width="100%"  onchange="location = this.value;">
+            <option data-hidden="true"></option>
+            <option selected value="javascript:;">產品通路便捷稽查作業平台​</option>
+            <option value="javascript:;">產品通路查詢平台(歷史區)</option>
+            <option value="javascript:;">違規廣告民眾查詢系統</option>
+            <option value="javascript:;">**違規廣告管理系統**</option>
+            <option value="javascript:;">全國法規資料庫</option>
+            <option value="javascript:;">食品法規查詢</option>
+            <option value="javascript:;">公共衛生資訊入口網</option>
+            <option value="javascript:;">食品藥物管理署公告事項</option>
+            <option value="javascript:;">商工登記資料公示查詢系統</option>
+            <option value="javascript:;">營業(稅籍)登記資料公示查詢</option>
+            <option value="javascript:;">可供食品使用原料一覽表</option>
+            <option value="javascript:;">線上教學專區</option>
+            <option value="javascript:;">食品消費紅綠燈 </option>
+    </select>
+</div>
+    <!-- 側選單新增一層，原結構需包一層<div class="panel level-1">跟新增<a href="#accordion1" class="toggle-side-bar tsb-1 collapsed" data-toggle="collapse" data-parent="#side-menu-1">第一層選單</a>去收合 須注意相對應的ID名稱-->
+    <div class="tab-pane fade" id="side-menu-1">
+    <!--<div class="panel level-1 m1"> <a href="../wellcom/todo_list.html" class="toggle-side-bar tsb-0 one-level collapsed">待辦事項​</a> </div>-->
+	<div class="panel level-1 m1">
+		<a href="#accordion1" class="toggle-side-bar tsb-1 collapsed" data-toggle="collapse" data-parent="#side-menu-2">焦點快訊</a>
+		<div class="panel-group side-bar collapse" id="accordion1">
+			<div class="panel m1-1">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">焦點快訊</span></a>
+			</div>
+			<div class="panel m1-2">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">新聞通報</span></a>
+			</div>
+		</div>
+	</div>
+	<div class="panel level-1 m2">
+		<a href="#accordion2" class="toggle-side-bar tsb-1 collapsed" data-toggle="collapse" data-parent="#side-menu-2">食品衛生管理</a>
+		<div class="panel-group side-bar collapse" id="accordion2">
+			<div class="panel m1-1">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">業者資料查詢</span></a>
+			</div>
+			<div class="panel m1-2">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">稽查事件查詢</span></a>
+			</div>
+			<div class="panel m1-3">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">GHP稽查查詢</span></a>
+			</div>
+			<div class="panel m1-4">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">抽驗稽查查詢</span></a>
+			</div>
+			<div class="panel m1-5">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">物品稽查查詢</span></a>
+			</div>
+			<div class="panel m1-6">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">食品安全管制稽查查詢</span></a>
+			</div>
+			<div class="panel m1-7">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">查驗登記產品查核資料查詢</span></a>
+			</div>
+			<div class="panel m1-8">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">查驗登記工廠查核資料查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">真空包裝工廠稽查查詢</span></a>
+			</div>
+			<div class="panel m1-10">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">登錄查核紀錄查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">派案查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">追溯追蹤稽查查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">一級品管查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">食品或餐飲服務等定型化契約查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">歷史檢驗資料查詢(LIMS)</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">輔導紀錄查詢</span></a>
+			</div>
+			<div class="panel m1-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">移入移出案件查詢</span></a>
+			</div>
+		</div>
+	</div>
+	<div class="panel level-1 m2"> <a href="javascript:;" class="toggle-side-bar tsb-00 one-level collapsed">食品中毒</a></div>
+    <div class="panel level-1 m3">
+		<a href="#accordion3" class="toggle-side-bar tsb-1 collapsed" data-toggle="collapse" data-parent="#side-menu-3">食品查驗</a>
+		<div class="panel-group side-bar collapse" id="accordion3">
+			<div class="panel m3-1">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">健康食品查驗登記資料查詢</span></a>
+			</div>
+			<div class="panel m3-2">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">輸入錠狀、膠囊狀食品查驗登記資料查詢</span></a>
+			</div>
+			<div class="panel m3-3">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">國產維生素類錠狀膠囊狀食品查驗登記資料查詢</span></a>
+			</div>
+			<div class="panel m3-4">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">基因改造食品查驗登記資料查詢</span></a>
+			</div>
+			<div class="panel m3-5">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">病人用特殊營養食品查驗登記資料查詢</span></a>
+			</div>
+			<div class="panel m3-6">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">嬰兒配方食品及較大嬰兒配方輔助食品許可資料查詢</span></a>
+			</div>
+			<div class="panel m3-7">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">食品添加物查驗登記資料查詢</span></a>
+			</div>
+		</div>
+	</div>
+	<div class="panel level-1 m4"> <a href="javascript:;" class="toggle-side-bar tsb-00 one-level collapsed">輸入食品邊境查驗</a></div>
+	    <div class="panel level-1 m4">
+		<a href="#accordion4" class="toggle-side-bar tsb-1 collapsed" data-toggle="collapse" data-parent="#side-menu-3">藥粧稽查記錄</a>
+		<div class="panel-group side-bar collapse" id="accordion4">
+			<div class="panel m4-1">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">化粧品稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-2">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">醫療器材稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-3">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">藥品稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-4">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">化粧品工廠稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-5">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">瘦身美容業稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-6">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">藥商\農局\醫療機構稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-7">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">通路藥品回收稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-8">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">藥廠自用原料查核通報稽查記錄查詢</span></a>
+			</div>
+			<div class="panel m4-9">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">用藥安全宣導通報查詢</span></a>
+			</div>
+			<div class="panel m4-10">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">回收藥品後續處理結果</span></a>
+			</div>
+			<div class="panel m4-11">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">回收醫療器材後續處理結果</span></a>
+			</div>
+			<div class="panel m4-12">
+				<a href="../pass/pass_qry_rlt.html" class="one-level"><span class="fadeIn animated">回收化粧品後續處理結果</span></a>
+			</div>
+		</div>
+	</div>
+	<div class="panel level-1">
+    <a href="javascript:;" class="toggle-side-bar one-level collapsed toggle-green">裁處資料</a>
+    </div><!-- panel level-1-->
+	<div class="panel level-1">
+    <a href="javascript:;" class="toggle-side-bar one-level collapsed toggle-green">二級驗證資料</a>
+    </div><!-- panel level-1-->
+</div>
+    
+    <div class="tab-pane fade" id="side-menu-10">
+        <div class="panel-group side-bar" id="accordion">
+        <div class="panel"> <a class="one-level sample-title" href="../../html/sample/sample-title.html">
+        <span class="fadeIn animated">標題</span></a></div>
+            <div class="panel">
+                <a class="collapsed sample-form" data-toggle="collapse" data-parent="#accordion" href="#AA2">  <span class="fadeIn animated">表格</span> </a>
+                <div id="AA2" class="panel-collapse collapse">
+                    <ul class="panel-body fadeIn animated">
+                        <li class="sample-form-single"><a href="../../html/sample/sample-form-single.html">單筆表格</a></li>
+                        <li class="sample-form-multi"><a href="../../html/sample/sample-form-multi.html">多筆表格</a></li>
+                      <!--   <li class="sample-form-picklist"><a href="../../html/sample/sample-form-picklist.html">挑選項目表格Picklist</a></li> -->
+                    </ul>
+                </div>
+            </div>
+            <div class="panel"> <a class="one-level sample-btn" href="../../html/sample/sample-btn.html"> <span class="fadeIn animated">按鈕</span></a></div>
+            <div class="panel"> <a class="one-level sample-step" href="../../html/sample/sample-step.html"> <span class="fadeIn animated">Step步驟</span></a></div>
+            <div class="panel"> <a class="one-level sample-popup" href="../../html/sample/sample-popup.html"> <span class="fadeIn animated">pop up</span></a></div>
+            <div class="panel"> <a class="one-level sample-alert" href="../../html/sample/sample-alert.html"> <span class="fadeIn animated">警告訊息</span></a></div>
+            <div class="panel"> <a class="one-level sample-tab" href="../../html/sample/sample-tab.html"> <span class="fadeIn animated">頁籤</span></a></div>
+            <!-- <div class="panel"> <a class="one-level sample-sitemap" href="../../html/sample/sample-sitemap.html">階層收合</a></div> -->
+            <div class="panel"> <a class="one-level sample-tooltip" href="../../html/sample/sample-tooltip.html"> <span class="fadeIn animated">工具提示tooltip</span></a></div>
+           <!-- <div class="panel"> <a class="one-level sample-page-tabs" href="../../html/sample/sample-page-tabs.html">分頁</a></div> -->
+            <div class="panel">
+                <a class="collapsed sample-error" data-toggle="collapse" data-parent="#accordion" href="#AA22">  <span class="fadeIn animated">Error 頁面</span> </a>
+                <div id="AA22" class="panel-collapse collapse">
+                    <ul class="panel-body fadeIn animated">
+                        <li><a href="../../html/sample/sample-403.html">403</a></li>
+                        <li><a href="../../html/sample/sample-404.html">404</a></li>
+                        <li><a href="../../html/sample/sample-500.html">500</a></li>
+                        <li><a href="../../html/sample/sample-comming.html">comming </a></li>
+                    </ul>
+                </div>
+            </div>
+             <!-- <div class="panel"> <a class="one-level sample-rwd" href="../../html/sample/sample-rwd.html">RWD</a></div> -->
+        </div>
+    </div>
+</div>
+<script>
+$(document).ready(function() {
+    contentHeight();
+    side_memu_toggle();
+    toggle_blue();
+    $('.selectpicker').selectpicker('refresh');
+
+});
+
+</script>
+        </div>
+        <div id="right-content">
+            <!-- <div class="content" style="padding: 0"> -->
+            <div class="breadcrumb-hold">
+                <ol class="breadcrumb">
+                    <li class="active">首頁</li>
+                </ol>
+            </div>
+            <div class="content">
+                <div class="wellcome">
+                    <div class="row">
+                        <div class="col col-sm-12">
+                            <h3>
+                                <p>親親愛的 OOO 您好！​ </p>
+                                <p>歡迎使用 <span class="big">便捷稽查作業平台​</span></p>
+                                <p class="date">成功登入時間 : 2018-08-08 12:00:00​</p>
+                            </h3>
+                            <div class="info">
+                                <a href="javascript:;" class="btn btn-default" data-toggle="collapse" data-target="#wait-list">
+                                    待辦清單 <span class="caret"></span>
+                                </a>
+                                <a href="javascript:;" class="btn btn-password"> 變更密碼 </a>
+                            <small>提醒您，透過網站右上角下拉選項，可快速切換您常用的系統​</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- / wellcome -->
+                <div id="wait-list" class="collapse in">
+                <!-- <div class="wait-list"> -->
+                    <ul>
+                        <li class="w-purple"><a href="javascript:;">
+                                <p class="num">41</p> <span>待稽查</span>
+                            </a>
+                        </li>
+                        <li class="w-blue"><a href="javascript:;">
+                                <p class="num">5</p> <span>待承辦​</span>
+                            </a>
+                        </li>
+                        <li class="w-green"><a href="javascript:;">
+                                <p class="num">9</p> <span>待審查</span>
+                            </a>
+                        </li>
+                        <li class="w-gold"><a href="javascript:;">
+                                <p class="num">36</p> <span>移出待確認​</span>
+                            </a> </li>
+                        <li class="w-orange"><a href="javascript:;">
+                                <p class="num">2</p> <span>移出待審查</span>
+                            </a> </li>
+                        <li class="w-red"><a href="javascript:;">
+                                <p class="num">7</p> <span>中毒待處理</span>
+                            </a> </li>
+                    </ul>
+                    <div class="clearfix"></div>
+                </div>
+				
+                <h2 class="table-tit ct"> <i class="icon-focus"></i><span>焦點快訊</span>
+                </h2>
+                <div class="focus-news">
+                    <div class="row">
+                        <div class="col col-sm-6">
+                            <ul class="list-news">
+                                <li><a href="javascript:;"><span class="date">2019/04/01 食藥署​
+</span><span>系統進行測試機資料庫中文化測試作業，將可能影響其功能正常，造成不便….​</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="col col-sm-6">
+                            <ul class="list-news">
+                                <li><a href="javascript:;"><span class="date">2019/10/24 食藥署​
+</span><span>系統維護公告：PMDS 將於10/24(一) 15:00~17:00停機進行維護​</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="javascript:;" class="more">more</a>
+                </div>
+				
+                <h2 class="table-tit ct"> <i class="icon-link"></i><span>相關連結</span>
+                <div class="owl-hold">
+                    <div class="owl-carousel owl-theme link_owl">
+                    <div class="item">
+                    <a href="javascript:;" target="_blank" title="XXX">
+                    <div class="owl-info">
+                        <span>
+                            <img src="../../inc/img/global/foot-icon-1.png" alt="">
+                        違規廣告民眾​<br>查詢系統​
+                        </span>
+                    </div>
+                    <img src="../../inc/img/global/space.png" alt="XXX">
+                    </a>
+                    </div>
+                    <div class="item">
+                    <a href="javascript:;" target="_blank" title="XXX">
+                    <div class="owl-info">
+                    <span>
+                        <img src="../../inc/img/global/foot-icon-2.png" alt="">
+                        公共衛生​<br>資訊入口網​</span>
+                    </div>
+                    <img src="../../inc/img/global/space.png" alt="XXX">
+                    </a>
+                    </div>
+                    <div class="item">
+                    <a href="javascript:;" target="_blank" title="XXX">
+                    <div class="owl-info">
+                    <span>
+                        <img src="../../inc/img/global/foot-icon-3.png" alt="">
+                        線上教學​<br> 專區​</span>
+                    </div>
+                    <img src="../../inc/img/global/space.png" alt="XXX">
+                    </a>
+                    </div>
+                    <div class="item">
+                    <a href="javascript:;" target="_blank" title="XXX">
+                    <div class="owl-info">
+                    <span>
+                        <img src="../../inc/img/global/foot-icon-4.png" alt="">
+                        食品消費​<br>紅綠燈</span>
+                    </div>
+                    <img src="../../inc/img/global/space.png" alt="XXX">
+                    </a>
+                    </div>
+                    <div class="item">
+                    <a href="javascript:;" target="_blank" title="XXX">
+                    <div class="owl-info">
+                    <span>
+                        <img src="../../inc/img/global/foot-icon-1.png" alt="">
+                        違規廣告民眾​<br>查詢系統​</span>
+                    </div>
+                    <img src="../../inc/img/global/space.png" alt="XXX">
+                    </a>
+                    </div>
+                    <div class="item">
+                    <a href="javascript:;" target="_blank" title="XXX">
+                    <div class="owl-info">
+                    <span>
+                        <img src="../../inc/img/global/foot-icon-2.png" alt="">
+                        公共衛生​<br>資訊入口網​</span>
+                    </div>
+                    <img src="../../inc/img/global/space.png" alt="XXX">
+                    </a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- main-container -->
+    <div id="footer">
+    <div id="topcontrol" class=""><i class="icon-chevron-up"></i></div>
+<!-- footer -->
+<footer>
+        <div class="foot-btm">
+            <div class="container">
+            <div class="info">
+                建議使用 IE8 以上版本之瀏覽器，螢幕解析度1024X768以上瀏覽  <a href="javascript:;" class="map">衛生福利部食品藥物管理署</a> ©2019 版權所有​<br>
+
+諮詢服務專線 : 0809-091-133    諮詢服務時間 : 08:00~12:00及13:00~18:00 (周一至周五)​
+            </div>
+
+            </div>
+        </div>
+</footer>
+<!-- /footer -->
+    </div>
+
+    <script>
+    // very simple to use!
+    $(document).ready(function() {
+        // $(".main-container").addClass("no-side-menu");
+        setTimeout(function() {
+            // $(".panel.m1 a").removeClass("collapsed").next(".panel-collapse").addClass("in");
+            $("#side-menu-1").siblings().removeClass("active in");
+            $("#side-menu-1").addClass("active in");
+        }, 500);
+        link_owl();
+		$('#cframe').load("./nav-area.html");
+    });
+    </script>
+</body>
+
+</html>
